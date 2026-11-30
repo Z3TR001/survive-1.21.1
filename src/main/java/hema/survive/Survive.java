@@ -1,5 +1,7 @@
 package hema.survive;
 
+import hema.survive.Body.BodyPayload;
+import hema.survive.Body.BodyTick;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.util.Identifier;
@@ -22,10 +24,11 @@ public class Survive implements ModInitializer {
 		Command.register();
 		SurviveItems.init();
 		ModEffects.init();
-		InjuryEvents.register();
 		ModSounds.init();
-		SlotLock.register();
 		HandRestrictions.register();
+		BodyData.init();
+		BodyPayload.register();
+		BodyTick.register();
 
 	}
 
