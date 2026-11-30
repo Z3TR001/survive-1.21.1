@@ -4,6 +4,8 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "LivingEntityMixin",
+    "PlayerInventoryMixin",
+    "ScreenHandlerMixin",
     "SlotMixin"
   ],
   "injectors": {
@@ -13,6 +15,7 @@
     "requireAnnotations": true
   },
   "client": [
-    "HandledScreenMixin"
+    "HandledScreenMixin",
+    "InGameHudMixin"
   ]
 }
