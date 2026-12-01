@@ -1,5 +1,6 @@
 package hema.survive;
 
+import hema.survive.Body.BodyState;
 import net.fabricmc.fabric.api.entity.event.v1.ServerPlayerEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
@@ -47,7 +48,7 @@ public class SurvivalTick {
                 continue;
 
 
-            boolean noSprint = Thirst.get(p) <= Thirst.SPRINT_LIMIT;
+            boolean noSprint = Thirst.get(p) <= Thirst.SPRINT_LIMIT || BodyState.cannotSprint(p);
             if (p.isSprinting() && noSprint) {
                 p.setSprinting(false);
             }
