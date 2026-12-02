@@ -30,6 +30,7 @@ public final class ConsumeHooks {
             }
         } else if (stack.isOf(Items.MILK_BUCKET)) {
             Thirst.add(p, 300);
+            protectAilmentsFromMilk(p);
         } else if (stack.isIn(ModTags.HYDRATING_FOODS)) {
             Thirst.add(p, 200);
         }
