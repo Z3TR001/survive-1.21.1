@@ -16,8 +16,10 @@
     "requireAnnotations": true
   },
   "client": [
+    "ArmorFeatureRendererMixin",
     "HandledScreenMixin",
     "InGameHudMixin",
-    "KeyboardInputMixin"
+    "KeyboardInputMixin",
+    "PlayerEntityRendererMixin"
   ]
 }
