@@ -144,4 +144,10 @@ public final class HitLocator {
         }
         return lateral >= 0 ? BodyPart.RIGHT_LEG : BodyPart.LEFT_LEG;
     }
+
+    public static BodyPart aimedLimb(ServerPlayerEntity target, PlayerEntity from) {
+        Vec3d eye = from.getEyePos();
+        BodyPart part = fromRay(target, eye, eye.add(from.getRotationVec(1.0f).multiply(6.0)), 0.1);
+        return part != null && part.isLimb() ? part : null;
+    }
 }

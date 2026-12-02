@@ -29,6 +29,8 @@ public class Survive implements ModInitializer {
 		BodyData.init();
 		BodyPayload.register();
 		BodyTick.register();
+		KnifePayload.register();
+		AmputatingKnife.register();
 
 	}
 
