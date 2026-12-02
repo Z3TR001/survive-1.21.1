@@ -22,4 +22,5 @@ public final class Tuning {
     public static final float HEAL_PCT_PER_HEART = 4.0f;
     public static final float BANDAGE_HEAL = 8.0f;
     public static final float SPLINT_HEAL = 35.0f;
+    public static final float BLOOD_PACKET = 35.0f;
 }

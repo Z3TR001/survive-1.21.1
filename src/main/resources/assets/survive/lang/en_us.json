@@ -38,5 +38,7 @@
   "message.survive.treated_other": "You treated %s's %s.",
   "message.survive.stump_bleeding": "Bandage the stump first.",
   "message.survive.two_hands": "You need both arms for that.",
-  "death.attack.survive_bleed": "%1$s bled out"
+  "death.attack.survive_bleed": "%1$s bled out",
+  "item.survive.blood_packet": "Blood Packet",
+  "itemGroup.survive": "Survive Items :) "
 }
