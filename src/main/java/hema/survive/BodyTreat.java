@@ -13,7 +13,8 @@ public final class BodyTreat {
         BANDAGE("message.survive.bandaged", SoundEvents.BLOCK_WOOL_PLACE),
         SPLINT("message.survive.splinted", SoundEvents.BLOCK_WOOD_PLACE),
         PROSTHETIC_ARM("message.survive.prosthetic_fitted", SoundEvents.BLOCK_ANVIL_PLACE),
-        PROSTHETIC_LEG("message.survive.prosthetic_fitted", SoundEvents.BLOCK_ANVIL_PLACE);
+        PROSTHETIC_LEG("message.survive.prosthetic_fitted", SoundEvents.BLOCK_ANVIL_PLACE),
+        GRAPPLING_HOOK("message.survive.hook_fitted", SoundEvents.BLOCK_ANVIL_PLACE);
 
         public final String doneKey;
         public final SoundEvent sound;
@@ -50,6 +51,8 @@ public final class BodyTreat {
                 return firstStump(d, BodyPart.RIGHT_ARM, BodyPart.LEFT_ARM);
             case PROSTHETIC_LEG:
                 return firstStump(d, BodyPart.RIGHT_LEG, BodyPart.LEFT_LEG);
+            case GRAPPLING_HOOK:
+                return (d.gone(BodyPart.LEFT_ARM) && !d.bleeding(BodyPart.LEFT_ARM)) ? BodyPart.LEFT_ARM : null;
         }
         return null;
     }
@@ -63,6 +66,9 @@ public final class BodyTreat {
     }
 
     public static String whyNot(Kind kind, BodyData d) {
+        if (kind == Kind.GRAPPLING_HOOK && d.gone(BodyPart.LEFT_ARM) && d.bleeding(BodyPart.LEFT_ARM)) {
+            return "message.survive.stump_bleeding";
+        }
         if (kind == Kind.PROSTHETIC_ARM || kind == Kind.PROSTHETIC_LEG) {
             BodyPart a = kind == Kind.PROSTHETIC_ARM ? BodyPart.RIGHT_ARM : BodyPart.RIGHT_LEG;
             BodyPart b = kind == Kind.PROSTHETIC_ARM ? BodyPart.LEFT_ARM : BodyPart.LEFT_LEG;
@@ -91,6 +97,14 @@ public final class BodyTreat {
             }
             case PROSTHETIC_ARM, PROSTHETIC_LEG -> {
                 d.prostheticMask |= part.bit();
+                if (part == BodyPart.LEFT_ARM)
+                    d.prostheticMask &= ~BodyData.HOOK_BIT;
+                d.setBleeding(part, false);
+                d.setHp(part, BodyData.PROSTHETIC_MAX);
+            }
+
+            case GRAPPLING_HOOK -> {
+                d.prostheticMask |= part.bit() | BodyData.HOOK_BIT;
                 d.setBleeding(part, false);
                 d.setHp(part, BodyData.PROSTHETIC_MAX);
             }

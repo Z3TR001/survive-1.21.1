@@ -46,6 +46,9 @@ public class SurviveItems {
 
     public static final Item AMPUTATING_KNIFE = register("amputating_knife", new AmputatingKnife(new Item.Settings().maxCount(1)));
 
+    public static final Item GRAPPLING_HOOK = register("grappling_hook", new BodyItem(new Item.Settings().maxCount(1), BodyTreat.Kind.GRAPPLING_HOOK, 100));
+
+
     public static final RegistryKey<ItemGroup> TAB_KEY = RegistryKey.of(RegistryKeys.ITEM_GROUP, Survive.id("survive"));
 
     private static Item register(String name, Item item){
@@ -63,6 +66,7 @@ public class SurviveItems {
             e.add(PROSTHETIC_ARM);
             e.add(PROSTHETIC_LEG);
             e.add(AMPUTATING_KNIFE);
+            e.add(GRAPPLING_HOOK);
         });
         Registry.register(Registries.ITEM_GROUP, TAB_KEY, FabricItemGroup.builder()
                 .icon(() -> new ItemStack(BANDAGE))
@@ -76,6 +80,7 @@ public class SurviveItems {
                     e.add(PROSTHETIC_ARM);
                     e.add(PROSTHETIC_LEG);
                     e.add(AMPUTATING_KNIFE);
+                    e.add(GRAPPLING_HOOK);
                 })
                 .build());
     }

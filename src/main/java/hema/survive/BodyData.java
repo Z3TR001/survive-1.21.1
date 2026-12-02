@@ -17,6 +17,7 @@ public final class BodyData {
     public static final float CRIPPLED = 25f;
     public static final float INJURED = 60f;
     public static final float BLOOD_MAX = 100f;
+    public static final int HOOK_BIT = 1 << 6;
 
     public static final Codec<BodyData> CODEC = RecordCodecBuilder.create(i -> i.group(
             Codec.FLOAT.listOf().fieldOf("hp").forGetter(BodyData::hpList),
@@ -120,6 +121,8 @@ public final class BodyData {
     }
 
     public boolean usableArm(BodyPart arm) {
+        if (arm == BodyPart.LEFT_ARM && hook())
+            return false;
         return !gone(arm) && hp(arm) >= CRIPPLED;
     }
 
@@ -160,5 +163,9 @@ public final class BodyData {
         for (int k = 0; k < 3; k++) list.add(((hpA >> (10 * k)) & 0x3FF) / 10f);
         for (int k = 0; k < 3; k++) list.add(((hpB >> (10 * k)) & 0x3FF) / 10f);
         return new BodyData(list, bleed, prosthetic, bloodTenths / 10f);
+    }
+
+    public boolean hook() {
+        return prosthetic(BodyPart.LEFT_ARM) && (prostheticMask & HOOK_BIT) != 0;
     }
 }

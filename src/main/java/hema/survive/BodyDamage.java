@@ -76,6 +76,8 @@ public final class BodyDamage {
         if (part.isLimb() && old > 0f && now <= 0f) {
             if (d.prosthetic(part)) {
                 d.prostheticMask &= ~part.bit();
+                if (part == BodyPart.LEFT_ARM)
+                    d.prostheticMask &= ~BodyData.HOOK_BIT;
                 d.setBleeding(part, false);
                 tell(p, "message.survive.prosthetic_broken", part);
                 ModSounds.play(p, ModSounds.BONE_CRACK, 1.0f, 0.7f);
