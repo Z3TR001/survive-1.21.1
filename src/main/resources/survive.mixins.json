@@ -7,6 +7,7 @@
     "PlayerEntityMixin",
     "PlayerInventoryMixin",
     "ScreenHandlerMixin",
+    "ServerPlayNetworkHandlerMixin",
     "SlotMixin"
   ],
   "injectors": {
