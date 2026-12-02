@@ -18,25 +18,30 @@ public class SurviveItems {
             p -> p.hasStatusEffect(ModEffects.PARASITES),
             p -> p.removeStatusEffect(ModEffects.PARASITES)));
 
-    public static final Item SPLINT = register("splint", new MedicalItem(new Item.Settings().maxCount(16),
-            60, UseAction.NONE, ModSounds.BANDAGE,
-            p -> p.hasStatusEffect(ModEffects.BROKEN_LEG) || p.hasStatusEffect(ModEffects.BROKEN_MAIN_HAND)
-                    || p.hasStatusEffect(ModEffects.BROKEN_OFF_HAND),
-            p -> {
-                if (p.hasStatusEffect(ModEffects.BROKEN_LEG)) p.removeStatusEffect(ModEffects.BROKEN_LEG);
-                else if (p.hasStatusEffect(ModEffects.BROKEN_MAIN_HAND)) p.removeStatusEffect(ModEffects.BROKEN_MAIN_HAND);
-                else p.removeStatusEffect(ModEffects.BROKEN_OFF_HAND);
-            }));
+    public static final Item BANDAGE = register("bandage", new BodyItem(new Item.Settings().maxCount(16), BodyTreat.Kind.BANDAGE, 32));
+
+    public static final Item SPLINT = register("splint", new BodyItem(new Item.Settings().maxCount(8), BodyTreat.Kind.SPLINT, 48));
+
+    public static final Item PROSTHETIC_ARM = register("prosthetic_arm", new BodyItem(new Item.Settings().maxCount(1), BodyTreat.Kind.PROSTHETIC_ARM, 100));
+
+    public static final Item PROSTHETIC_LEG = register("prosthetic_leg", new BodyItem(new Item.Settings().maxCount(1), BodyTreat.Kind.PROSTHETIC_LEG, 100));
 
 
-            private static Item register(String name, Item item){
+
+    private static Item register(String name, Item item){
         return Registry.register(Registries.ITEM, Survive.id(name), item);
-            }
+    }
 
-            public static void init() {
-                ItemGroupEvents.modifyEntriesEvent(ItemGroups.FOOD_AND_DRINK).register(e -> {
-                    e.add(BOILED_WATER);
-                    e.add(ANTIPARASITIC);
-                });
-            }
+    public static void init() {
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.FOOD_AND_DRINK).register(e -> {
+            e.add(BOILED_WATER);
+            e.add(ANTIPARASITIC);
+        });
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(e -> {
+            e.add(BANDAGE);
+            e.add(SPLINT);
+            e.add(PROSTHETIC_ARM);
+            e.add(PROSTHETIC_LEG);
+        });
+    }
 }
