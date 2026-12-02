@@ -35,13 +35,6 @@ public abstract class LivingEntityMixin {
 		}
 	}
 
-	@Inject(method = "applyDamage", at = @At("HEAD"), cancellable = true)
-	private void survive$bodyDamage(DamageSource source, float amount, CallbackInfo ci) {
-		if ((Object) this instanceof ServerPlayerEntity player && BodyDamage.intercept(player, source, amount)) {
-			ci.cancel();
-		}
-	}
-
 	@Inject(method = "heal", at = @At("HEAD"), cancellable = true)
 	private void survive$bodyHeal(float amount, CallbackInfo ci) {
 		if ((Object) this instanceof ServerPlayerEntity player && !player.isCreative() && !player.isSpectator()) {
