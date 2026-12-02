@@ -53,6 +53,7 @@ public class SurviveClient implements ClientModInitializer {
         HudRenderCallback.EVENT.register(SurviveClient::hud);
 
         AmputatingKnife.openSelector = hand -> MinecraftClient.getInstance().setScreen(new LimbSelectScreen(hand));
+        GrappleClient.init();
 
         EntityModelLayerRegistry.registerModelLayer(ProstheticFeatureRenderer.LAYER, ProstheticFeatureRenderer::createModelData);
         LivingEntityFeatureRendererRegistrationCallback.EVENT.register((entityType, entityRenderer, helper, context) -> {

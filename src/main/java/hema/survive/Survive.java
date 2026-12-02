@@ -31,6 +31,8 @@ public class Survive implements ModInitializer {
 		BodyTick.register();
 		KnifePayload.register();
 		AmputatingKnife.register();
+		GrapplePayloads.register();
+		Grapple.register();
 
 	}
 

@@ -52,5 +52,8 @@
   "message.survive.cut_blocked.right_main": "How the hell are you gonna cut off your right arm while holding the knife with it? (knife is in your main hand = right arm)",
   "message.survive.cut_blocked.left_main": "Lefty move... but the knife is in your main hand, which is your left arm. You can't saw off the arm that's holding the saw.",
   "message.survive.cut_blocked.right_off": "The knife is in your offhand and your offhand is your right arm. Cutting off the arm that's holding the knife? Not today.",
-  "message.survive.cut_blocked.left_off": "The knife is in your left arm. Sadly Physics says you can't cut off the arm that's still gripping it."
+  "message.survive.cut_blocked.left_off": "The knife is in your left arm. Sadly Physics says you can't cut off the arm that's still gripping it.",
+  "item.survive.grappling_hook": "Grappling Hook",
+  "message.survive.hook_fitted": "You fitted a grappling hook.",
+  "message.survive.hook_miss": "Nothing to hook onto."
 }
