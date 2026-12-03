@@ -185,8 +185,9 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 ***
 
-# Little Things
+# Other Things
 
+*   I made a Hit Locator so if you get hit in the arm by a player it will damage there and yeh its pretty gud also for severing.
 *   Splints and Prosthetics work on other players too , not just Bandages , so play medic with your friends
 *   Hurt arms mine slower and hurt legs make you jump lower
 *   Zombies and spiders have their own favorite spots to hit you
