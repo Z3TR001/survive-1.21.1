@@ -1,8 +1,8 @@
 # Hema’s Hellish Survival Era
 
-Download :
+Download : https://modrinth.com/mod/hema-s-hellish-survival
 
-GUIDE :
+GUIDE : https://www.youtube.com/watch?v=rZy4NFZk37Y&feature=youtu.be
 
 This mod is a Minecraft mod that Changes the Whole Survival Parts of Minecraft and dive deep into it's core mechanics
 its not just items , You got a new damage system and dying system , HUD, Grappling hooks , Thirst, parasites, blood,
@@ -229,7 +229,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 ***
 # How to Download
 
-* Link: 
+* Link: https://modrinth.com/mod/hema-s-hellish-survival
 * It's pretty simple just download the mod file from curseforge and make sure that uhh you also have the fabric api for 1.21.1
 * and put them both in your %appdata% .minecraft mods folder
 * then run da game dude , its 2026 . <3
