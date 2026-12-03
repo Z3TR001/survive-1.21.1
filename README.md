@@ -14,7 +14,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Thirst Bar
 
-<img width="850" height="381" alt="image" src="https://github.com/user-attachments/assets/6b6dd030-bb99-4f20-b86c-788ae41f4a9b" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/70a6fc681aa779970dc87c67f33487329b24f429.png)
 
 *   It's a bar for Thirst.
 *   It drops like hunger by time and needs you to boil water bottles drink Clean Boiled water or you get Parasites
@@ -26,7 +26,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Boiled Water Bottle
 
-<img width="854" height="480" alt="2026-12-03_01 54 49" src="https://github.com/user-attachments/assets/169fccd6-82e9-4150-ac4a-ae29c5bac520" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/5d0c28454377e6114b8294c94104c8f3874e82e7_0.webp)
 
 *   The safe way to drink , you cook a water bottle in a Campfire , Furnace or Smoker
 *   Campfire takes 30 s , Furnace 10 s and the Smoker only 5 s so just get a smoker dude
@@ -36,8 +36,9 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Parasites
 
-<img width="854" height="480" alt="2026-12-02_05 53 20" src="https://github.com/user-attachments/assets/bb27d199-3107-49b6-92d1-b677b56d71df" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/13b1538e2579eee1676fab7c00790d6f25db3c1c.png)
 
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/2856b7c97281fd6be53246b2ca8bb65afa8ec749_0.webp)
 *   Plain water potions and raw meat, fish, rotten flesh and spider eyes can give you Parasites.
 *   Parasites cost hunger and thirst and cause nausea until you drink the Antiparasitic Tonic , or you wait 15 min and it goes away by itself
 
@@ -45,7 +46,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Antiparasitic Tonic
 
-<img width="1920" height="1080" alt="2026-12-03_02 25 51" src="https://github.com/user-attachments/assets/88db1bf1-5eef-47a8-aa38-a74ed7d6a347" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/2856b7c97281fd6be53246b2ca8bb65afa8ec749_0.webp)
 
 *   It cures Parasites , thats it
 *   Craft it with 2 Pumpkin Seeds + Sweet Berries + Glass Bottle , its shapeless so put them anywhere
@@ -54,7 +55,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Hot
 
-<img width="498" height="184" alt="image" src="https://github.com/user-attachments/assets/b1354f06-29c6-4de4-af9f-c22d8b924b93" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/f305362b9f783b6df2552a0bcb9d5f789ab421eb.png)
 
 *   Thirst lower faster while sprinting in hot biomes like desert , badlands , savanna or in the Nether and it beeps
 *   It also drops faster in the day sun or when you are on fire
@@ -64,7 +65,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Body Damage
 
-<img width="306" height="194" alt="image" src="https://github.com/user-attachments/assets/919f8d36-be86-4cf6-af39-2be2a49fdcea" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/78d482a05e7f2f3b4c5e61657ce3b81044bcf073.png)
 
 *   No more vanilla hearts , your body is 6 parts Head , Torso , Right Arm , Left Arm , Right Leg , Left Leg and each one goes from 100% to 0%
 *   Where you get hit matters , arrows and melee hit the exact part , falls hit your legs , fire burns torso and legs and explosions hit EVERYTHING
@@ -75,7 +76,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Body HUD
 
-<img width="854" height="480" alt="2026-12-03_02 28 11" src="https://github.com/user-attachments/assets/c34194ab-5cb1-412d-93ee-23210f65ca5a" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/8c1a3cd1a69b98312e4807c1e7b1699f5af1e4db.png)
 
 *   Press B to turn the body HUD on and off
 *   Its a little body on your screen that shows every part , the hurt ones change look so you see whats wrong right away
@@ -86,7 +87,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Limbs and Injuries
 
-<img width="854" height="480" alt="2026-12-03_02 30 13" src="https://github.com/user-attachments/assets/9d173512-e0b9-4756-b91f-17198f33e2bf" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/c3b6c378c92e616053aad64efabeb89c929de148.png)
 
 *   Under 60% the limb is injured so its slower and weaker , under 25% its crippled and bleeds , at 0% its gone
 *   Arms : lose both and your main hand and hotbar get locked , lose one and your offhand gets locked , and bows need both arms
@@ -97,7 +98,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Blood and Bleeding
 
-<img width="194" height="101" alt="image" src="https://github.com/user-attachments/assets/08721cb9-2fa2-4475-a5fb-3a1f5de1f671" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/746556de87966fc51d252fd38804648fd6063969.png)
 
 *   Crippled limbs bleed , stumps bleed even more and head and torso bleed worse than the limbs
 *   Small bleeds stop by themselves after a while but a stump needs a Bandage
@@ -117,7 +118,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Bandage
 
-<img width="854" height="480" alt="2026-12-03_02 32 24" src="https://github.com/user-attachments/assets/a46edc1e-237a-41b9-a6f2-91da4aac1351" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/8d0e4d15aa84d465763135226ea31d85784b0b7f_0.webp)
 
 *   Stops the bleeding and heals a bit , works on yourself and on other players
 *   Craft it with 2 Paper + String and you get 2 Bandages , shapeless
@@ -126,7 +127,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Splint
 
-<img width="854" height="480" alt="2026-12-03_02 32 50" src="https://github.com/user-attachments/assets/c3d070c7-1373-4f10-896d-8fd4bbe8f014" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/cb79414787483c195700acde3068c2c646550652_0.webp)
 
 *   Heals a big chunk of your most hurt limb
 *   Craft it with 2 Sticks + String , shapeless too
@@ -135,7 +136,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Blood Packet
 
-<img width="854" height="480" alt="2026-12-03_02 31 13" src="https://github.com/user-attachments/assets/aa63846d-c07f-4591-a1c0-b4dc162e8fef" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/71abc0d99a12f7ec5bed8894e51b5b722b729f4b.png)
 
 *   Hold right click to drink it and get 35% blood back
 *   Craft it with Glass Bottle + Red Dye + Redstone , shapeless
@@ -144,9 +145,9 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Prosthetic Arm and Leg
 
-<img width="854" height="480" alt="2026-12-03_02 37 35" src="https://github.com/user-attachments/assets/998092c6-9dd6-4bc0-8c24-394bdca90689" />
-<img width="854" height="480" alt="2026-12-03_02 38 02" src="https://github.com/user-attachments/assets/169e4d8c-559a-4f2a-8f5c-f2c573016338" />
-<img width="854" height="480" alt="2026-12-03_02 38 39" src="https://github.com/user-attachments/assets/74635b9a-5c6e-4674-a712-778c97bfaeca" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/06a36e8f96e914f0e59fc720ea46e5b3a8ab852b.png)
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/006c668af4422c9bedd570f30b75e68a1357ab86.png)
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/4bb2fbcce6a3b07042f6197ccaba058bb5a1b5c2.png)
 
 *   Fit it on a bandaged stump by holding right click and you get your limb back , up to 60% health and a little slower
 *   If it breaks it just falls off , no bleeding
@@ -156,8 +157,8 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 ***
 
 # Amputating Knife
-<img width="854" height="480" alt="2026-12-03_02 40 16" src="https://github.com/user-attachments/assets/9f853c78-a326-4fe5-baed-538a712abd8a" />
 
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/0f8a24829f29cc65f373247097804d9fafab01cb.png)
 
 *   Cuts limbs off , on yourself or on other players , yes im serious
 *   On yourself right click and pick the limb from the screen , you cant cut the arm that is holding the knife and the game will roast you for trying
@@ -168,9 +169,9 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Grappling Hook
 
-<img width="854" height="480" alt="2026-12-03_02 40 44" src="https://github.com/user-attachments/assets/d32a5b40-0248-49e2-8d5a-31085837367d" />
-<img width="854" height="480" alt="2026-12-03_02 42 00" src="https://github.com/user-attachments/assets/d78e6515-a52c-4d6d-849a-4318c80caa7f" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/007a0f18b5798cc408d5f6955735610242690f54.png)
 
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/d4aaf7764665d7053505403ec8cbc21ae9c5abea.png)
 *   Fits on your left arm stump (arm gone + bandaged) just like a prosthetic , and your offhand gets locked while its on
 *   Press F to shoot it at the block you are looking at and it pulls you there , press F again to let go and fall
 *   Craft it with Iron Ingot on top and bottom , String on the left and right and a Chain in the middle
@@ -179,7 +180,7 @@ The idea of this Mod is to follow Minecraft 's Iconic Original IDEA OF SURVIVAL 
 
 # Creative Tab
 
-<img width="854" height="480" alt="2026-12-03_02 42 24" src="https://github.com/user-attachments/assets/e99134dc-0fad-49c6-bda8-a808bb31da91" />
+![Replace this with a description](https://cdn.modrinth.com/data/cached_images/d7c045654a47f2736e252c57a7361f6bc168cdb2_0.webp)
 
 *   All the items are in one creative tab called Survive Items :)
 
